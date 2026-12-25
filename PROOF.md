@@ -39,7 +39,7 @@ b=\begin{cases}6&t=4,\ \text{near},\\8&t=4,\ \text{far},\\3t&t\ge5.\end{cases}
 **Theorem.** For eventually nonincreasing $p$, almost surely there are infinitely many pairs in the given range with $I(m,n)\ge t$ if and only if
 
 $$
-\sum_{k\ge1} k^{\theta b-1}p(k)^b=\infty. \tag{1}
+\sum_{k\ge1} k^{\theta b-1}p(k)^b=\infty. \qquad\text{(1)}
 $$
 
 More generally put $N_j=100^j$, $`B_j=[N_j,100N_j)\cap\mathbb N`$ for $j\ge0$, and
@@ -82,7 +82,7 @@ For any pattern above with $t\ge4$, or for $t=3$ and $h=3$, write $r(F)$ for the
 
 ```math
 \theta v-s=\frac{(t-4)(t-h)}{3t}\ge0,\qquad
-s-r(F)\lt \theta(v-|F|)\quad(0\lt |F|\lt v). \tag{2}
+s-r(F)\lt \theta(v-|F|)\quad(0\lt |F|\lt v). \qquad\text{(2)}
 ```
 
 In particular, if $s=\theta v$ then $r(F)>\theta|F|$ for every nonempty proper subset.
@@ -104,7 +104,7 @@ Here $\theta(t+1+5l)/2-(l+1)$ is affine in $l$ and positive at both $0$ and $t-1
 Suppose $t\ge4$ and $`\sum H_j^b\lt \infty`$. For one pattern, bin its positive vertex values by the blocks $B_j$ and order the rows so that their indices satisfy $`0\le k_1\le\cdots\le k_v`$. There are finitely many orderings. Greedily retain a row if it raises the rank of those already retained; write $P$ for the retained indices. The $s$ retained values determine the integer parameters uniquely. Thus the number of tuples in these bins is at most $`100^s 100^{\sum_{i\in P}k_i}`$. Since the vertices are distinct, the expected number present is at most
 
 ```math
-100^s\,100^{\sum_{i\in P}k_i-\theta\sum_i k_i}\prod_{i=1}^v H_{k_i}. \tag{3}
+100^s\,100^{\sum_{i\in P}k_i-\theta\sum_i k_i}\prod_{i=1}^v H_{k_i}. \qquad\text{(3)}
 ```
 
 Set $k_0=0$. The coefficient of $`k_i-k_{i-1}`$ in the exponent after $100^s$ is
